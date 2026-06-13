@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+
+{% block title %}About{% endblock title %}
+
+{% block body %}
+<style>
+  body{
+     background-color: grey;
+     position: absolute;
+     top: 0;
+     right: 0;
+     bottom: 0;
+     left: 0;
+     background-image: url('https://img.freepik.com/premium-photo/summer-season-snack-ice-cream-blue-background-with-text-space-flat-cartoon-style-ice-cream-high-qual_721440-14197.jpg?w=360');
+     background-size: cover;
+    
+  }
+ </style>
+<div class="container">
+    <h1>Please Register Here</h1>
+    <form method="post" action="/register">
+      {% csrf_token %}
+  <form class="row g-3 needs-validation" novalidate>
+    <div class="col-md-4 position-relative">
+        <label for="validationTooltip01"  class="form-label">First name</label>
+        <input type="text" class="form-control" name="First_name"placeholder="Enter your first name" id="validationTooltip01" required>
+      <div class="valid-tooltip">
+          Looks good!
+      </div>
+    </div>
+    <div class="col-md-4 position-relative">
+        <label for="validationTooltip02"  class="form-label">Last name</label>
+        <input type="text" class="form-control" name="Last_name"placeholder="Enter your last name" id="validationTooltip02"  required>
+      <div class="valid-tooltip">
+          Looks good!
+      </div>
+      </div>
+      <div class="col-md-4 position-relative">
+        <label for="validationTooltipUsername"  class="form-label">Username</label>
+        <div class="input-group has-validation">
+          <span class="input-group-text" id="validationTooltipUsernamePrepend">@</span>
+          <input type="text" name="Username" class="form-control"placeholder="Please use @ for unique username" id="validationTooltipUsername"
+            aria-describedby="validationTooltipUsernamePrepend" required>
+          <div class="invalid-tooltip">
+            Please choose a unique and valid username.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 position-relative">
+        <label for="validationTooltip03" class="form-label">City</label>
+        <input type="text"  name="City" class="form-control" id="validationTooltip03" required>
+        <div class="invalid-tooltip">
+          Please provide a valid city.
+        </div>
+      </div>
+      <br>
+      <div class="col-md-3 position-relative">
+        <label for="validationTooltip04" class="form-label">State</label>
+        <select class="form-select"  name="State" id="validationTooltip04" required>
+          <option selected disabled value="">Choose...</option>
+          <option>
+            <li>Ahmedabad</li>
+          </option>
+          <option>
+            <li>Delhi</li>
+          </option>
+          <option>
+            <li>Bombey</li>
+          </option>
+        </select>
+        <div class="invalid-tooltip">
+          Please select a valid state.
+        </div>
+      </div>
+      <br>
+      <div class="col-md-3 position-relative">
+        <label for="validationTooltip05"  class="form-label">Zip</label>
+        <input type="text" name="Zip" class="form-control" id="validationTooltip05" required>
+        <div class="invalid-tooltip">
+          Please provide a valid zip.
+        </div>
+      </div>
+      <br>
+      <div class="col-12">
+        <button class="btn btn-primary" type="submit">Submit form</button>
+      </div>
+
+    </form>
+
+
+
+{% endblock body %}

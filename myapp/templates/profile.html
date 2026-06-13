@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em;
+}
+
+.profile-section {
+    background-color: #f7f7f7;
+    padding: 2em;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-section img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.profile-section ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.profile-section li {
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    clear: both;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Settings</a></li>
+                <li><a href="#">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="profile-section">
+            <h1>{{ username }}</h1>
+            <p>{{ bio }}</p>
+            <img src="{{ profilePicture }}" alt="Profile Picture">
+            <ul>
+                <li><strong>Email:</strong> {{ email }}</li>
+                <li><strong>Location:</strong> {{ location }}</li>
+                <li><strong>Joined:</strong> {{ joined }}</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <div class="col-12 col-md">
+            <img class="mb-2" src="https://media1.thehungryjpeg.com/thumbs2/ori_3804691_n81fuwgnalu1542l5anwupo6n6jmfbu5df1c7fux_monogram-pg-logo-design.jpg" alt="" width="50" height="55">
+            <small class="d-block mb-3 text-body-secondary">&copy;APPLIED BY PG</small>
+        
+    </footer>
+</body>
+</html>
+
+
